@@ -28,7 +28,7 @@ export const PERKS: PerkItem[] = [
     ],
     applyNote: "시리즈B 이전 스타트업 대상",
     status: "활성",
-    notionPageId: "319554b4-bcb5-81e0-8e23-e583585a5e7a",
+    notionPageId: "3584ccd1-5488-83e8-b487-81f922f82aac",
   },
   {
     id: "anthropic",
@@ -45,7 +45,7 @@ export const PERKS: PerkItem[] = [
     ],
     applyNote: "회사 이메일로 Anthropic Console 가입 필요",
     status: "활성",
-    notionPageId: "319554b4-bcb5-8100-a8a1-c05764afb44d",
+    notionPageId: "86a4ccd1-5488-83a2-b340-015aca4f3df9",
   },
   {
     id: "microsoft",
@@ -63,7 +63,7 @@ export const PERKS: PerkItem[] = [
     ],
     applyNote: "Microsoft for Startups Investor Network 소속 스타트업 대상",
     status: "활성",
-    notionPageId: "319554b4-bcb5-817a-8744-c6f6ed727585",
+    notionPageId: "d954ccd1-5488-831b-9742-811ad1a5240b",
   },
   {
     id: "nvidia",
@@ -84,7 +84,7 @@ export const PERKS: PerkItem[] = [
     ],
     applyNote: "개발자 1명 이상, 법인 설립 10년 미만, 운영 중인 웹사이트 보유 필요",
     status: "활성",
-    notionPageId: "33c554b4-bcb5-8168-9353-f97dcdeafff8",
+    notionPageId: "fa74ccd1-5488-8318-9d2b-018bb2541798",
   },
   {
     id: "spin",
@@ -105,7 +105,7 @@ export const PERKS: PerkItem[] = [
     ],
     applyNote: "",
     status: "활성",
-    notionPageId: "336554b4-bcb5-8127-a072-c5cdf00e08a1",
+    notionPageId: "4754ccd1-5488-8311-87eb-814a6674a52b",
   },
   {
     id: "aws",
@@ -122,7 +122,7 @@ export const PERKS: PerkItem[] = [
     ],
     applyNote: "제휴코드: 1pEDQ",
     status: "활성",
-    notionPageId: "324554b4-bcb5-81db-b141-e7ef0294ba3d",
+    notionPageId: "2224ccd1-5488-82dd-baed-011e20eef01a",
   },
   {
     id: "notion",
@@ -139,7 +139,7 @@ export const PERKS: PerkItem[] = [
     ],
     applyNote: "신규 계정 대상",
     status: "활성",
-    notionPageId: "319554b4-bcb5-8083-abab-e56fc3998281",
+    notionPageId: "d024ccd1-5488-822f-8bc9-81fc24b6cf44",
   },
   {
     id: "linkedin",
@@ -156,7 +156,7 @@ export const PERKS: PerkItem[] = [
     ],
     applyNote: "KIAC 사업운영실을 통해 이메일 접수",
     status: "활성",
-    notionPageId: "319554b4-bcb5-816b-bc73-fd4ed5913974",
+    notionPageId: "3834ccd1-5488-8215-b56d-0137ade2215e",
   },
   {
     id: "teamcookie",
@@ -173,7 +173,7 @@ export const PERKS: PerkItem[] = [
     ],
     applyNote: "KIAC 사업운영실을 통해 신청",
     status: "활성",
-    notionPageId: "33c554b4-bcb5-8116-8a09-ede31d67ec28",
+    notionPageId: "1b14ccd1-5488-820e-8808-818d12a32f40",
   },
   {
     id: "ncp",
@@ -190,7 +190,7 @@ export const PERKS: PerkItem[] = [
     ],
     applyNote: "네이버클라우드 신규 고객, 사업자 자격 가입 필요",
     status: "활성",
-    notionPageId: "34a554b4-bcb5-811e-9806-fbf52f6159e4",
+    notionPageId: "1334ccd1-5488-8353-a783-01a9137c9324",
   },
   {
     id: "snslab",
@@ -207,7 +207,7 @@ export const PERKS: PerkItem[] = [
     ],
     applyNote: "투어 신청 후 상담 시 할인 안내",
     status: "활성",
-    notionPageId: "359554b4-bcb5-81dc-8fe7-c0c91b7a853b",
+    notionPageId: "ea04ccd1-5488-83a8-aae5-810c4cedef2f",
   },
   {
     id: "zuzu",
@@ -224,7 +224,7 @@ export const PERKS: PerkItem[] = [
     ],
     applyNote: "택 1 혜택 (무료체험 또는 법인설립 패키지)",
     status: "활성",
-    notionPageId: "359554b4-bcb5-812a-946c-d6727cab71c8",
+    notionPageId: "3264ccd1-5488-832d-b864-8113d8b1cb5c",
   },
 ];
 
