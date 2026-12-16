@@ -17,6 +17,7 @@ export async function POST(request: NextRequest) {
       contactTitle,
       contactEmail,
       contactPhone,
+      homepage,
       portfolioId,
     } = body;
 
@@ -26,7 +27,8 @@ export async function POST(request: NextRequest) {
       !articleContent ||
       !requestedDate ||
       !contactName ||
-      !contactEmail
+      !contactEmail ||
+      !homepage
     ) {
       return NextResponse.json(
         { error: "필수 항목을 모두 입력해주세요." },
@@ -59,6 +61,7 @@ export async function POST(request: NextRequest) {
       contactTitle: contactTitle || "",
       contactEmail,
       contactPhone: contactPhone || "",
+      homepage,
       portfolioId: portfolioId || undefined,
     });
 

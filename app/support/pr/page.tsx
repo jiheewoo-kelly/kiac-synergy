@@ -14,6 +14,7 @@ export default function PRSupportPage() {
     contactTitle: "",
     contactEmail: "",
     contactPhone: "",
+    homepage: "",
   });
   const [portfolioId, setPortfolioId] = useState<string | null>(null);
   const [images, setImages] = useState<{ file: File; preview: string }[]>([]);
@@ -199,6 +200,9 @@ export default function PRSupportPage() {
               onChange={(e) => setForm({ ...form, requestedDate: e.target.value })}
               className={inputClass}
             />
+            <p className="mt-1.5 text-xs text-gray-400">
+              배포 요청일 기준 최소 2영업일 전에 신청해주세요.
+            </p>
           </div>
           <div>
             <label className="block text-xs font-semibold text-main mb-1.5">
@@ -278,6 +282,17 @@ export default function PRSupportPage() {
                 placeholder="010-0000-0000"
               />
             </div>
+          </div>
+          <div>
+            <label className="block text-xs font-semibold text-main mb-1.5">홈페이지 *</label>
+            <input
+              type="text"
+              required
+              value={form.homepage}
+              onChange={(e) => setForm({ ...form, homepage: e.target.value })}
+              className={inputClass}
+              placeholder="example.com"
+            />
           </div>
         </div>
 
