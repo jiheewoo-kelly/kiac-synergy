@@ -327,6 +327,7 @@ export async function submitPRRequest(data: {
   contactTitle: string;
   contactEmail: string;
   contactPhone: string;
+  homepage: string;
   portfolioId?: string;
 }) {
   // 설명에 PR 관련 상세 정보를 모아서 기록
@@ -335,6 +336,7 @@ export async function submitPRRequest(data: {
     `[배포 요청일] ${data.requestedDate}`,
     data.contactTitle ? `[담당자 직책] ${data.contactTitle}` : "",
     data.contactPhone ? `[담당자 연락처] ${data.contactPhone}` : "",
+    `[홈페이지] ${data.homepage}`,
     "",
     data.articleContent,
   ].filter(Boolean);
